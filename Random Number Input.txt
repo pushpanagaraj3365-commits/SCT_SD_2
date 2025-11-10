@@ -1,0 +1,20 @@
+import random
+
+# Random number guessing game
+print("🎯 Welcome to the Number Guessing Game!")
+
+# Generate a random number between 1 and 100
+number = random.randint(1, 100)
+
+# Ask the user to guess
+guess = int(input("Guess a number between 1 and 100: "))
+
+# Compare the guess with the generated number
+if guess == number:
+    print("🎉 Congratulations! You guessed the correct number!")
+elif guess > number:
+    print("Too high! Try guessing a smaller number.")
+else:
+    print("Too low! Try guessing a larger number.")
+
+print(f"(The correct number was: {number})")
